@@ -1,6 +1,10 @@
 # IIT Data Science Portfolio
 
-A course-aligned refresher in applied data science, machine learning and IoT, following the E&ICT Academy, IIT Guwahati curriculum. The notebooks contain practice examples and practical applications in project management, clinical operations and business.
+A course-aligned refresher in applied data science, machine learning and IoT, following the E&ICT Academy, IIT Guwahati curriculum. The notebooks contain practice examples and practical applications in project management, clinical operations and business. My focus is healthcare technology implementation, clinical operations analytics, and AI adoption.
+
+[Applied projects](https://github.com/asd1298/portfolio-projects) | [Interactive clinic operations dashboard](https://public.tableau.com/app/profile/aashvi.doshi/viz/ClinicOperationsSyntheticPractice/ClinicOperationsSyntheticPractice) | [Notebook checks](https://github.com/asd1298/iit-data-science-portfolio/actions/workflows/notebooks.yml)
+
+The applied projects demonstrate practical deliverables, while this repository documents the underlying technical practice.
 
 ## Notebook index
 
@@ -29,7 +33,7 @@ A course-aligned refresher in applied data science, machine learning and IoT, fo
 
 ## Tableau practice library
 
-[Explore the Tableau lesson guides and synthetic workbook datasets](tableau/README.md). Five lesson packs and a live-session supplement progress from foundations through charts, dashboards, tables and filters, and sets, parameters and time series.
+[Explore the Tableau lesson guides and synthetic workbook datasets](tableau/README.md). Lessons 18 to 22 are intentionally Tableau practice guides (PDFs and Excel data), not missing Python notebooks. Five lesson packs and a live-session supplement progress from foundations through charts, dashboards, tables and filters, and sets, parameters and time series.
 
 ## Mathematics, statistics and probability
 
@@ -46,10 +50,22 @@ A course-aligned refresher in applied data science, machine learning and IoT, fo
 | [30: Normal and Poisson Distributions](IIT_30_Normal_Poisson_Distributions.ipynb) | PDF, PMF, CDF, interval and tail probabilities |
 | [31: Probability Rules and Bayes' Theorem](IIT_31_Probability_Rules_Bayes_Theorem.ipynb) | Event rules, joint and conditional probability, priors, likelihood and posterior probabilities |
 
-## Format
+## Format and reproducibility
 
-Concept definitions, five practice examples per concept, executed outputs below each input, and three applied use cases. Open notebooks in Jupyter with the Python 3 kernel and run cells in order.
+Concept definitions, five practice examples per concept, executed outputs below each input, and three applied use cases. Notebook 07 uses fixed example values so it runs unattended; commented interactive alternatives are included.
 
-For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml statsmodels jupyter`. Full automated profiling in Notebooks 15 and 16B is optional; Pandas alternatives are included.
+Use Python 3.12 with a virtual environment or select the equivalent environment in Anaconda/Jupyter:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip check
+python scripts/verify_notebooks.py
+```
+
+On Windows, activate with `.venv\Scripts\activate` instead. The verification script validates saved outputs, checks for blocking keyboard input, executes the published notebooks in fresh Jupyter kernels, and checks selected numerical results independently. The GitHub Actions workflow runs the same checks without overwriting the notebooks.
+
+Open notebooks with the environment's Python kernel and run cells in order. Saved charts and outputs are intentionally retained for reading on GitHub; the largest notebook is about 1.8 MB, mostly embedded plots. Optional profiling tools in Notebooks 15 and 16B are separate from the reproducible core. Pandas alternatives run without these tools; see [optional EDA setup](requirements/README.md).
 
 Only practice examples and synthetic data are included; original course materials and private records are excluded.

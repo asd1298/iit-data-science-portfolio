@@ -1,0 +1,25 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local environments and editor settings
+.venv/
+.venv-eda/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+
+# Local notebook execution and reports (published examples stay tracked)
+.executed/
+reports/
+*.log
