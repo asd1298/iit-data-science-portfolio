@@ -29,12 +29,27 @@ A course-aligned refresher in applied data science, machine learning and IoT, fo
 
 ## Tableau practice library
 
-[Explore the Tableau lesson guides and synthetic workbook datasets](tableau/README.md). Five lessons progress from foundations through charts, dashboards, tables and filters, and sets, parameters and time series.
+[Explore the Tableau lesson guides and synthetic workbook datasets](tableau/README.md). Five lesson packs and a live-session supplement progress from foundations through charts, dashboards, tables and filters, and sets, parameters and time series.
+
+## Mathematics, statistics and probability
+
+| Notebook | Topics |
+|---|---|
+| [23: Scalars, Vectors, Matrices and Text Vectorization](IIT_23_Scalars_Vectors_Matrices_Text_Vectorization.ipynb) | Scalar and vector shapes, matrices, CountVectorizer and term counts |
+| [24: NumPy Matrix Operations](IIT_24_NumPy_Matrix_Operations.ipynb) | Axis operations, multiplication, transpose, trace, determinants, powers and eigenvalues |
+| [25: Descriptive Statistics](IIT_25_Descriptive_Statistics.ipynb) | Data types, encoding, missingness, central tendency, dispersion and distribution plots |
+| [26: Scaling, Sampling and Correlation](IIT_26_Scaling_Sampling_Correlation.ipynb) | Standardization, min-max scaling, sampling, central limit theorem, covariance and correlation |
+| [27: Hypothesis Testing and t-Tests](IIT_27_Hypothesis_Testing_and_T_Tests.ipynb) | Null and alternative hypotheses, one-sample, independent Welch and paired t-tests |
+| [27B: Test Errors, Critical Values and z-Tests](IIT_27B_Test_Errors_Critical_Values_and_Z_Tests.ipynb) | Type I and II errors, power and z-tests for means and proportions |
+| [28: Chi-Square Tests](IIT_28_Chi_Square_Test.ipynb) | Independence, expected counts, goodness of fit, homogeneity and sparse tables |
+| [29: Analysis of Variance](IIT_29_Analysis_of_Variance.ipynb) | One-way and two-way ANOVA, replication, interaction and assumptions |
+| [30: Normal and Poisson Distributions](IIT_30_Normal_Poisson_Distributions.ipynb) | PDF, PMF, CDF, interval and tail probabilities |
+| [31: Probability Rules and Bayes' Theorem](IIT_31_Probability_Rules_Bayes_Theorem.ipynb) | Event rules, joint and conditional probability, priors, likelihood and posterior probabilities |
 
 ## Format
 
 Concept definitions, five practice examples per concept, executed outputs below each input, and three applied use cases. Open notebooks in Jupyter with the Python 3 kernel and run cells in order.
 
-For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml jupyter`. Full automated profiling in Notebooks 15 and 16B is optional; Pandas alternatives are included.
+For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml statsmodels jupyter`. Full automated profiling in Notebooks 15 and 16B is optional; Pandas alternatives are included.
 
 Only practice examples and synthetic data are included; original course materials and private records are excluded.
