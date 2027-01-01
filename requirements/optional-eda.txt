@@ -1,0 +1,5 @@
+# Optional report engines, separate from the core verification environment.
+# Install in a separate Python 3.12 environment; not used by CI.
+ydata-profiling==4.18.4
+sweetviz==2.3.3
+dtale==3.23.0
