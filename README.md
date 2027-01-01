@@ -22,13 +22,19 @@ A course-aligned refresher in applied data science, machine learning and IoT, fo
 | [14 — EDA Part 1](IIT_14_Exploratory_Data_Analysis_Part_1.ipynb) | Data types, missing values, correlation, distributions and encoding |
 | [15 — EDA Part 2](IIT_15_Exploratory_Data_Analysis_Part_2.ipynb) | Data joins, categorical grouping, ratings and profiling |
 | [16 — Titanic Cabin and Fare EDA](IIT_16_Titanic_Cabin_Fare_EDA.ipynb) | Fictional practice dataset: cabin, fare, survival summaries and outliers |
+| [16B — Automated EDA](IIT_16B_Automatic_EDA.ipynb) | Profiling, Sweetviz, D-Tale, reporting workflow and runnable Pandas alternatives |
 | [17 — Python Data Visualization: Matplotlib](IIT_17_Python_Data_Visualization.ipynb) | Axes, chart types, annotations, styling, grouped bars and polynomial fitting |
 | [17B — Python Data Visualization: Seaborn](IIT_17B_Python_Seaborn.ipynb) | Facets, themes, density plots, fitting distributions, swarm, strip, violin and pairplots |
+| [17C — Pandas Plotting](IIT_17C_Pandas_Plotting.ipynb) | DataFrame plots, scatter matrices, hexbin, cumulative time series and chart styling |
+
+## Tableau practice library
+
+[Explore the Tableau lesson guides and synthetic workbook datasets](tableau/README.md). Five lessons progress from foundations through charts, dashboards, tables and filters, and sets, parameters and time series.
 
 ## Format
 
 Concept definitions, five practice examples per concept, executed outputs below each input, and three applied use cases. Open notebooks in Jupyter with the Python 3 kernel and run cells in order.
 
-For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml jupyter`. Full automated profiling in Notebook 15 is optional; a Pandas fallback is included.
+For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml jupyter`. Full automated profiling in Notebooks 15 and 16B is optional; Pandas alternatives are included.
 
 Only practice examples and synthetic data are included; original course materials and private records are excluded.
