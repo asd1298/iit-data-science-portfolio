@@ -53,3 +53,16 @@ Concept definitions, five practice examples per concept, executed outputs below 
 For the data science notebooks, install dependencies if needed: `python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl lxml statsmodels jupyter`. Full automated profiling in Notebooks 15 and 16B is optional; Pandas alternatives are included.
 
 Only practice examples and synthetic data are included; original course materials and private records are excluded.
+
+## Machine learning
+
+| Notebook | Topics |
+|---|---|
+| [32: Introduction to Machine Learning](IIT_32_Introduction_to_Machine_Learning.ipynb) | Learning types, data preparation, model workflow, evaluation, AI and NLP, reinforcement learning basics |
+| [33: Linear Regression](IIT_33_Linear_Regression.ipynb) | Least squares, assumptions, advertising and mixed-feature EDA, evaluation and prediction |
+| [33B: Linear Regression Diagnostics](IIT_33B_Linear_Regression_Diagnostics.ipynb) | Adjusted R squared, F and t tests, AIC and BIC, residual diagnostics, influence and multicollinearity |
+| [33C: Regularization and Generalization](IIT_33C_Regression_Regularization_and_Generalization.ipynb) | Gradient descent, bias and variance, Ridge and Lasso, validation, model persistence |
+| [34: Logistic Regression](IIT_34_Logistic_Regression.ipynb) | Sigmoid, log odds, binary loss, thresholds, confusion matrix, ROC and AUC |
+| [34B: Classification Workflows](IIT_34B_Classification_Workflows.ipynb) | Passenger-style EDA, categorical encoding, imbalance and SMOTE, multiclass digits and attrition |
+| [35: Decision Trees](IIT_35_Decision_Tree.ipynb) | Entropy, Gini, information gain, pruning, multiclass quality and training-only parameter search |
+| [36: Random Forest](IIT_36_Random_Forest.ipynb) | Bootstrap sampling, random features, Iris classification, probabilities, OOB, feature importance and cost-sensitive evaluation |
