@@ -6,11 +6,11 @@ Original fictional datasets, guided exercises and checked results for the Tablea
 
 | Lesson | Practice guide | Data source |
 |---|---|---|
-| 18 — Foundations | [PDF](Tableau_Foundations_Practice.pdf) | [Excel data](Tableau_Practice_Data.xlsx) |
-| 19 — Charts | [PDF](IIT_19_Tableau_Charts_Guide.pdf) | [Excel data](Tableau_19_Charts_Practice_Data.xlsx) |
-| 20 — Dashboards and Stories | [PDF](Tableau_Dashboards_Stories_Practice.pdf) | [Excel data](Tableau_Dashboards_Practice_Data.xlsx) |
-| 21 — Tables and Filters | [PDF](IIT_21_Tableau_Tables_Filters.pdf) | [Excel data](Tableau_Tables_Filters_Data.xlsx) |
-| 22 — Sets, Parameters and Time Series | [PDF](Tableau_22_Sets_Parameters_Time_Series_Practice.pdf) | [Excel data](Tableau_22_Practice_Data.xlsx) |
+| 18: Foundations | [PDF](Tableau_Foundations_Practice.pdf) | [Excel data](Tableau_Practice_Data.xlsx) |
+| 19: Charts | [PDF](IIT_19_Tableau_Charts_Guide.pdf) | [Excel data](Tableau_19_Charts_Practice_Data.xlsx) |
+| 20: Dashboards and Stories | [PDF](Tableau_Dashboards_Stories_Practice.pdf) | [Excel data](Tableau_Dashboards_Practice_Data.xlsx) |
+| 21: Tables and Filters | [PDF](IIT_21_Tableau_Tables_Filters.pdf) | [Excel data](Tableau_Tables_Filters_Data.xlsx) |
+| 22: Sets, Parameters and Time Series | [PDF](Tableau_22_Sets_Parameters_Time_Series_Practice.pdf) | [Excel data](Tableau_22_Practice_Data.xlsx) |
 
 ### Dashboard design preview
 
