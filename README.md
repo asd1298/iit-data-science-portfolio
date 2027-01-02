@@ -82,3 +82,20 @@ Only practice examples and synthetic data are included; original course material
 | [34B: Classification Workflows](IIT_34B_Classification_Workflows.ipynb) | Passenger-style EDA, categorical encoding, imbalance and SMOTE, multiclass digits and attrition |
 | [35: Decision Trees](IIT_35_Decision_Tree.ipynb) | Entropy, Gini, information gain, pruning, multiclass quality and training-only parameter search |
 | [36: Random Forest](IIT_36_Random_Forest.ipynb) | Bootstrap sampling, random features, Iris classification, probabilities, OOB, feature importance and cost-sensitive evaluation |
+| [37: K-Nearest Neighbors](IIT_37_K_Nearest_Neighbors.ipynb) | Distance metrics, scaling, neighbor weighting, tuning and evaluation |
+| [37B: Gaussian Naive Bayes](IIT_37B_Gaussian_Naive_Bayes.ipynb) | Bayes probabilities, Gaussian likelihood, Iris and Wine classification, model assumptions |
+| [38: Bagging and Boosting](IIT_38_Bagging_and_Boosting.ipynb) | Voting, bagging, AdaBoost, gradient boosting, XGBoost and model comparison |
+| [39: Support Vector Machines](IIT_39_Support_Vector_Machines.ipynb) | Margins, kernels, C, gamma, SVC, regression and novelty detection |
+| [40: K-Means Clustering](IIT_40_K_Means_Clustering.ipynb) | Scaling, K-means++, inertia, elbow, silhouette and segment profiles |
+| [40B: Hierarchical and Density-Based Clustering](IIT_40B_Hierarchical_and_Density_Based_Clustering.ipynb) | Distance, linkage, dendrograms, DBSCAN, noise and method comparison |
+| [41: Handling Imbalanced Data](IIT_41_Handling_Imbalanced_Data.ipynb) | Stratification, class weights, resampling, SMOTETomek, NearMiss and threshold selection |
+| [42: Principal Component Analysis](IIT_42_Principal_Component_Analysis.ipynb) | Variance, standardization, projection, reconstruction and cross-validated comparison |
+
+For the full ML exercises on Linux, including XGBoost, SMOTETomek and NearMiss, install `requirements-ml.txt` alongside the core pins:
+
+```bash
+python -m pip install -r requirements.txt -r requirements-ml.txt
+python -m pip check
+```
+
+The optional ML dependency file uses the CPU-only XGBoost wheel on Linux. On other supported platforms, use `xgboost==3.2.0` instead of `xgboost-cpu==3.2.0`; platform-specific installation has not been verified. GitHub Actions installs the full Linux ML environment.

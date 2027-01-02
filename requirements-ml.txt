@@ -1,0 +1,4 @@
+# Additional ML dependencies tested on Linux (Python 3.12)
+xgboost-cpu==3.2.0
+imbalanced-learn==0.14.2
+sklearn-compat==0.1.6
