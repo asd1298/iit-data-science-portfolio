@@ -14,7 +14,7 @@ The applied projects demonstrate practical deliverables, while this repository d
 | [02: Strings](IIT_02_Python_Strings.ipynb) | Creation, indexing, slicing, string operations and immutability |
 | [03: Lists](IIT_03_Python_Lists.ipynb) | Creation, indexing, slicing, mutation, sorting and list operations |
 | [04: Dictionaries](IIT_04_Python_Dictionaries.ipynb) | Key-value pairs, lookup, updates, iteration and conversion |
-| [05: Tuples](IIT_05_Python_Tuples.ipynb) | Creation, indexing, immutability, comparison, iteration and deduplication |
+| [05: Tuples](IIT_05_Python_Tuples.ipynb) | Creation, indexing, immutability, comparison, iteration, membership, count, index, packing/unpacking and deduplication |
 | [06: Sets](IIT_06_Python_Sets.ipynb) | Unique values, set operations, union, intersection and differences |
 | [07: Conditionals and Loops](IIT_07_Python_Conditionals_Loops.ipynb) | If/else, elif, for/while, iteration and control flow |
 | [08: Python Functions](IIT_08_Python_Functions.ipynb) | Function definitions, parameters, return values, formatting and lambda |
