@@ -1,0 +1,38 @@
+name: Notebook checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements/constraints-py312.txt
+      - name: Install reproducible dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Register isolated Python kernel
+        run: python -m ipykernel install --user --name python3
+      - name: Verify saved outputs and execute every notebook
+        env:
+          MPLBACKEND: module://matplotlib_inline.backend_inline
+          MPLCONFIGDIR: ${{ runner.temp }}/mplconfig
+          PYTHONHASHSEED: '0'
+        run: python scripts/verify_notebooks.py
+      - name: Verify no tracked output changes
+        run: git diff --exit-code

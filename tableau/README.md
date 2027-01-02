@@ -13,6 +13,10 @@ Original fictional datasets, guided exercises and checked results for the Tablea
 | 21: Tables and Filters | [PDF](IIT_21_Tableau_Tables_Filters.pdf) | [Excel data](Tableau_Tables_Filters_Data.xlsx) |
 | 22: Sets, Parameters and Time Series | [PDF](Tableau_22_Sets_Parameters_Time_Series_Practice.pdf) | [Excel data](Tableau_22_Practice_Data.xlsx) |
 
+### Interactive dashboard
+
+[Open the published clinic operations dashboard on Tableau Public](https://public.tableau.com/app/profile/aashvi.doshi/viz/ClinicOperationsSyntheticPractice/ClinicOperationsSyntheticPractice). This uses fictional practice data and is separate from the HTML design preview below.
+
 ### Dashboard design preview
 
 [Open or download the standalone HTML preview](Tableau_Dashboard_Design_Preview.html). This is a design prototype for reproducing the dashboard in Tableau; it is not a Tableau Public publication.
